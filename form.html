@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form</title>
+</head>
+<body>
+    <form method="post">
+        <label>Username:</label>
+        <input type="text" id="username" class="username" placeholder="Enter your name" reuired>
+        <br><br>
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="text" placeholder="Phone Number" pattern="[0-9]{10}" >
+        <br><br>
+        <label>Password:</label>
+        <input type="password" placeholder="Password" required>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender">Female
+        <input type="radio" name="gender">Male
+        <br><br>
+        <label>Skills:</label>
+        <input type="checkbox">HTML
+        <input type="checkbox">CSS
+        <input type="checkbox">JS
+        <input type="checkbox">PYTHON <br><br>
+        <label>Age:</label>
+        <input type="number" min="18" max="35">
+        <br><br>
+        <label>Language:</label>
+        <select>
+            <option value="-----------"></option>
+            <option>Malayalam</option>
+            <option>English</option>
+            <option>Hindi</option>
+        </select><br><br>
+        <label>Address:</label><br>
+        <textarea placeholder="enter your address" rows="5" col="10"></textarea>
+        <br><br>
+        <input type="text" value="India" readonly>
+        <br><br>
+        <input type="button" value="Submit">
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="button">Button</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

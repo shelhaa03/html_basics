@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registration form</title>
+</head>
+<body>
+    <form method="post">
+        <label>Name:</label>
+        <input type="text" id="name" class="name" placeholder="Enter your name" required>
+        <br><br>
+        <label>Age:</label>
+        <input type="number" min="18" max="30">
+        <br><br>
+        <label>Email:</label>
+        <input type="text" placeholder="Enter your Email" required>
+        <br><br>
+        <label>password</label>
+        <input type="password" placeholdr="Strong Password required">
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="number" placeholder="Enter your Number" pattern="[0-9]{10}">
+        <br><br>
+        <label>Course:</label>
+        <input type="checkbox"> Data Analytics
+        <input type="checkbox"> Mern Stack
+        <input type="checkbox"> Python Full Stack
+        <br><br>
+        <label>Skill</label>
+        <select>
+            <option value="----------"></option>
+            <option>HTML</option>
+            <option>CSS</option>
+        </select><br><br>
+        <label>feedback:</label><br>
+        <textarea placeholder="Enter your Address" row="5" cols="10"></textarea>
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>    
+</body>
+</html>
